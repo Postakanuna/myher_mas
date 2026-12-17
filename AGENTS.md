@@ -118,6 +118,7 @@ Every former god file is a **facade** (public entry points + the names other pac
 
 ## Rules that apply everywhere
 
+- **Agent work:** Verify assumptions; use the simplest focused change; set and run acceptance checks; disclose gaps; get approval for unapproved high-risk actions.
 - **No defensive clutter:** no wrappers or `try/except: pass` around code that cannot fail, no flags
   nobody sets, no dead code wired in without E2E proof. Comments keep the WHY, cut the WHAT.
 - **Never infer process identity from argv substrings;** use
